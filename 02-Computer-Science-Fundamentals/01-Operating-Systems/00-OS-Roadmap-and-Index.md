@@ -25,7 +25,7 @@ The objective is to understand how operating systems work internally and how the
 | Completed Modules | 0 |
 | Total Lessons | 67 |
 | Completed Lessons | 0 |
-| Overall Status | Not Started |
+| Overall Status | Started |
 
 ---
 
@@ -33,10 +33,11 @@ The objective is to understand how operating systems work internally and how the
 
 ### MODULE 1 – Introduction to Operating System
 
-- [ ] 1. Introduction to the Course
-- [ ] 2. OS: What Does It Do?
+- [x] 1. Introduction to the Course
+- [x] 2. OS: What Does It Do?
 - [ ] 3. John von Neumann Architecture + History of Operating Systems
 
+**Detailed Notes:** [01 – Introduction to Operating Systems](./01-Introduction-to-Operating-Systems.md)
 
 ## 🎯 Final Outcome
 
