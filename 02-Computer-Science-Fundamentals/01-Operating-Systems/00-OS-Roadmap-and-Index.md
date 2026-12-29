@@ -22,9 +22,9 @@ The objective is to understand how operating systems work internally and how the
 | Metric | Progress |
 |---|---|
 | Total Modules | 7 |
-| Completed Modules | 0 |
+| Completed Modules | 1 |
 | Total Lessons | 67 |
-| Completed Lessons | 0 |
+| Completed Lessons | 4 |
 | Overall Status | Started |
 
 ---
@@ -33,9 +33,12 @@ The objective is to understand how operating systems work internally and how the
 
 ### MODULE 1 – Introduction to Operating System
 
+**Status:** 🟢 Completed
+
 - [x] 1. Introduction to the Course
 - [x] 2. OS: What Does It Do?
-- [ ] 3. John von Neumann Architecture + History of Operating Systems
+- [x] 3. John von Neumann Architecture + History of Operating Systems
+- [x] Lecture 4 – Modes of CPU Execution + FORK()
 
 **Detailed Notes:** [01 – Introduction to Operating Systems](./01-Introduction-to-Operating-Systems.md)
 
