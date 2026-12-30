@@ -42,6 +42,15 @@ The objective is to understand how operating systems work internally and how the
 
 **Detailed Notes:** [01 – Introduction to Operating Systems](./01-Introduction-to-Operating-Systems.md)
 
+### MODULE 2 – Scheduling Algorithms in Process Management
+
+**Status:** In Progress
+
+- [x] Lecture 1 – What is a Process?
+
+**Detailed Notes:** [02 – Scheduling Algorithms in Process Management](./02-Scheduling-Algorithms-in-Process-Management.md)
+
+
 ## 🎯 Final Outcome
 
 By completing this roadmap, I aim to understand the fundamentals of operating systems, connect theoretical concepts with practical Linux and programming experience, and confidently explain OS concepts in technical interviews.
