@@ -38,17 +38,18 @@ The objective is to understand how operating systems work internally and how the
 - [x] 1. Introduction to the Course
 - [x] 2. OS: What Does It Do?
 - [x] 3. John von Neumann Architecture + History of Operating Systems
-- [x] Lecture 4 – Modes of CPU Execution + FORK()
+- [x] 4. Modes of CPU Execution + FORK()
 
-**Detailed Notes:** [01 – Introduction to Operating Systems](./01-Introduction-to-Operating-Systems.md)
+**Detailed Notes:** [01 – Introduction to Operating Systems]
 
 ### MODULE 2 – Scheduling Algorithms in Process Management
 
 **Status:** In Progress
 
 - [x] Lecture 1 – What is a Process?
+- [x] Lecture 2 – Process States, Queues and Schedulers
 
-**Detailed Notes:** [02 – Scheduling Algorithms in Process Management](./02-Scheduling-Algorithms-in-Process-Management.md)
+**Detailed Notes:** [02 – Scheduling Algorithms in Process Management]
 
 
 ## 🎯 Final Outcome
